@@ -1,45 +1,29 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>魔方图解</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>魔方图解 · 三阶魔方学习手册</title>
 </head>
 <body>
   <div class="shell">
     <aside class="sidebar">
-      <a class="brand" href="#/notation">
-        <span class="brand-mark" aria-hidden="true">
-          <i></i><i></i><i></i><i></i>
-        </span>
-        <span>魔方图解</span>
-      </a>
-
-      <nav class="nav" id="nav" aria-label="主导航">
-        <a href="#/notation" data-nav="notation">记号</a>
-
-        <a href="#/f2l" data-nav="algs">公式</a>
-        <div class="subnav" id="subnav">
-          <a href="#/f2l" data-group="f2l">F2L</a>
-          <a href="#/oll" data-group="oll">OLL</a>
-          <a href="#/pll" data-group="pll">PLL</a>
+      <div class="side-head">
+        <a class="brand" href="#/notation"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 2 33 10v16l-15 8L3 26V10Z" fill="#3865ea"/><path d="m3 10 15 8 15-8M18 18v16M10 6l16 8v8l-8 5-15-8M25 6l-15 8v8" fill="none" stroke="white" stroke-width="1.8"/></svg>魔方图解</a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">目录</button>
+      </div>
+      <nav id="navigation" aria-label="主导航">
+        <a href="#/notation" data-nav="notation">记号指南</a>
+        <a href="#/f2l" data-nav="algs">CFOP 公式库</a>
+        <div class="groups" hidden>
+          <a href="#/f2l" data-group="f2l">F2L · 前两层</a>
+          <a href="#/oll" data-group="oll">OLL · 顶层朝向</a>
+          <a href="#/pll" data-group="pll">PLL · 顶层排列</a>
         </div>
       </nav>
-
-      <div class="side-foot">
-        <span id="route-hint"></span>
-      </div>
     </aside>
-
-    <div class="main">
-      <main id="app"></main>
-      <footer class="foot">
-        <span>cube-guide</span>
-        <span>魔方图解</span>
-      </footer>
-    </div>
+    <main id="app"></main>
   </div>
-
   <script type="module" src="/src/main.js"></script>
 </body>
 </html>

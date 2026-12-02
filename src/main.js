@@ -1,72 +1,65 @@
 import './style.css';
+import cases from './core/cases.json';
 import { renderNotation } from './pages/notation.js';
+import { renderGallery } from './pages/gallery.js';
 import { renderAlgs } from './pages/algs.js';
 
-const ROUTES = {
-  '#/notation': { nav: 'notation', title: '记号', render: renderNotation },
-  '#/f2l': { nav: 'algs', title: 'F2L', render: () => renderAlgs('f2l') },
-  '#/oll': { nav: 'algs', title: 'OLL', render: () => renderAlgs('oll') },
-  '#/pll': { nav: 'algs', title: 'PLL', render: () => renderAlgs('pll') }
-};
+const app = document.querySelector('#app');
+const nav = document.querySelector('#navigation');
+const groups = nav.querySelector('.groups');
+const galleryScroll = new Map();
+const menu = document.querySelector('.menu-toggle');
+let previousGallery;
+let page;
 
-const DEFAULT_ROUTE = '#/notation';
-const app = document.getElementById('app');
-const nav = document.getElementById('nav');
-const subnav = document.getElementById('subnav');
-const hint = document.getElementById('route-hint');
-
-function currentRoute() {
-  const hash = location.hash || DEFAULT_ROUTE;
-  return ROUTES[hash] ? hash : DEFAULT_ROUTE;
+function markCurrent(link, current) {
+  if (current) link.setAttribute('aria-current', 'page');
+  else link.removeAttribute('aria-current');
 }
 
-function markNav(activeNav, hash) {
-  nav.querySelectorAll('a[data-nav]').forEach((a) => {
-    if (a.dataset.nav === activeNav) {
-      a.setAttribute('aria-current', 'page');
-    } else {
-      a.removeAttribute('aria-current');
-    }
-  });
-
-  subnav.querySelectorAll('a').forEach((a) => {
-    const target = '#/' + a.dataset.group;
-    if (target === hash) {
-      a.setAttribute('aria-current', 'page');
-    } else {
-      a.removeAttribute('aria-current');
-    }
-  });
-
-  subnav.hidden = activeNav !== 'algs';
+function setMenu(open) {
+  menu.setAttribute('aria-expanded', String(open));
+  nav.classList.toggle('open', open);
 }
 
-let cleanup = null;
+menu.onclick = () => setMenu(menu.getAttribute('aria-expanded') === 'false');
+nav.addEventListener('click', event => {
+  if (event.target.closest('a') && nav.classList.contains('open')) {
+    setMenu(false);
+    menu.focus();
+  }
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && nav.classList.contains('open')) {
+    setMenu(false);
+    menu.focus();
+  }
+});
 
 function render() {
-  const hash = currentRoute();
-  const route = ROUTES[hash];
+  const match = /^#\/(f2l|oll|pll)(?:\/([1-9]\d*))?$/.exec(location.hash);
+  const group = match?.[1];
+  const index = Number(match?.[2]) - 1;
+  const row = cases[group]?.[index];
+  const gallery = group && !row ? group : null;
 
-  if (location.hash !== hash) {
-    location.replace(hash);
-    return;
+  if (previousGallery) galleryScroll.set(previousGallery, window.scrollY);
+  page?.__cleanup?.();
+
+  if (row) page = renderAlgs(group, index);
+  else if (gallery) page = renderGallery(group);
+  else page = renderNotation();
+  app.replaceChildren(page);
+  previousGallery = gallery;
+  window.scrollTo(0, galleryScroll.get(gallery) || 0);
+
+  groups.hidden = !group;
+  nav.querySelector('[data-nav="algs"]').classList.toggle('active', Boolean(group));
+  markCurrent(nav.querySelector('[data-nav="notation"]'), !group);
+  for (const link of groups.querySelectorAll('a')) {
+    markCurrent(link, link.dataset.group === group);
   }
-
-  markNav(route.nav, hash);
-
-  if (typeof cleanup === 'function') cleanup();
-  cleanup = null;
-
-  app.innerHTML = '';
-  const page = route.render();
-  app.appendChild(page);
-
-  if (typeof page.__cleanup === 'function') cleanup = page.__cleanup;
-
-  if (hint) hint.textContent = hash;
-  window.scrollTo(0, 0);
+  document.title = (row?.name || group?.toUpperCase() || '记号指南') + ' · 魔方图解';
 }
-
 window.addEventListener('hashchange', render);
-window.addEventListener('DOMContentLoaded', render);
 render();

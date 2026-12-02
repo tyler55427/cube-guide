@@ -1,0 +1,923 @@
+{
+  "f2l": [
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上右。观察两块如何进入右前槽。",
+      "name": "F2L 01",
+      "group": "基础插入",
+      "solutions": [
+        "U R U' R'",
+        "y U F U' F' y'"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上前。观察两块如何进入右前槽。",
+      "name": "F2L 02",
+      "group": "基础插入",
+      "solutions": [
+        "y U' L' U L"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上后。观察两块如何进入右前槽。",
+      "name": "F2L 03",
+      "group": "基础插入",
+      "solutions": [
+        "R U R'"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上左。观察两块如何进入右前槽。",
+      "name": "F2L 04",
+      "group": "基础插入",
+      "solutions": [
+        "F' U' F"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上后。观察两块如何进入右前槽。",
+      "name": "F2L 05",
+      "group": "角棱分离",
+      "solutions": [
+        "U' R U R' U2 R U' R'"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上左。观察两块如何进入右前槽。",
+      "name": "F2L 06",
+      "group": "角棱分离",
+      "solutions": [
+        "y U L' U' L U2 L' U L"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上左。观察两块如何进入右前槽。",
+      "name": "F2L 07",
+      "group": "角棱分离",
+      "solutions": [
+        "U' R U2 R' U2 R U' R'"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上后。观察两块如何进入右前槽。",
+      "name": "F2L 08",
+      "group": "角棱分离",
+      "solutions": [
+        "y U L' U2 L U2 L' U L"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上左。观察两块如何进入右前槽。",
+      "name": "F2L 09",
+      "group": "角棱分离",
+      "solutions": [
+        "U' R U R' U R U R'"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上后。观察两块如何进入右前槽。",
+      "name": "F2L 10",
+      "group": "角棱分离",
+      "solutions": [
+        "U' R U' R' U F' U' F"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上后。观察两块如何进入右前槽。",
+      "name": "F2L 11",
+      "group": "角棱分离",
+      "solutions": [
+        "U R U2 R' U R U' R'"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上左。观察两块如何进入右前槽。",
+      "name": "F2L 12",
+      "group": "角棱分离",
+      "solutions": [
+        "y U' L' U2 L U' L' U L"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上左。观察两块如何进入右前槽。",
+      "name": "F2L 13",
+      "group": "角棱分离",
+      "solutions": [
+        "U2 R U R' U R U' R'"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上后。观察两块如何进入右前槽。",
+      "name": "F2L 14",
+      "group": "角棱分离",
+      "solutions": [
+        "y U2 L' U' L U' L' U L"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在下前右，红蓝棱块在上右。观察两块如何进入右前槽。",
+      "name": "F2L 15",
+      "group": "角块在槽内",
+      "solutions": [
+        "U' R' F R F' R U R'"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在下前右，红蓝棱块在上前。观察两块如何进入右前槽。",
+      "name": "F2L 16",
+      "group": "角块在槽内",
+      "solutions": [
+        "U R U' R' U' F' U F"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在下前右，红蓝棱块在上右。观察两块如何进入右前槽。",
+      "name": "F2L 17",
+      "group": "角块在槽内",
+      "solutions": [
+        "R U' R' U R U' R'"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在下前右，红蓝棱块在上前。观察两块如何进入右前槽。",
+      "name": "F2L 18",
+      "group": "角块在槽内",
+      "solutions": [
+        "y L' U L U' L' U L"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在下前右，红蓝棱块在上右。观察两块如何进入右前槽。",
+      "name": "F2L 19",
+      "group": "角块在槽内",
+      "solutions": [
+        "R U R' U' R U R'"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在下前右，红蓝棱块在上前。观察两块如何进入右前槽。",
+      "name": "F2L 20",
+      "group": "角块在槽内",
+      "solutions": [
+        "y L' U' L U L' U' L"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在前右。观察两块如何进入右前槽。",
+      "name": "F2L 21",
+      "group": "棱块在槽内",
+      "solutions": [
+        "U R U' R' U R U' R' U R U' R'"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在前右。观察两块如何进入右前槽。",
+      "name": "F2L 22",
+      "group": "棱块在槽内",
+      "solutions": [
+        "U' R' F R F' R U' R'"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在前右。观察两块如何进入右前槽。",
+      "name": "F2L 23",
+      "group": "棱块在槽内",
+      "solutions": [
+        "U' R U' R' U2 R U' R'"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在前右。观察两块如何进入右前槽。",
+      "name": "F2L 24",
+      "group": "棱块在槽内",
+      "solutions": [
+        "U' R U R' U F' U' F"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在前右。观察两块如何进入右前槽。",
+      "name": "F2L 25",
+      "group": "棱块在槽内",
+      "solutions": [
+        "U R U R' U2 R U R'"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在前右。观察两块如何进入右前槽。",
+      "name": "F2L 26",
+      "group": "棱块在槽内",
+      "solutions": [
+        "U F' U' F U' R U R'"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上前。观察两块如何进入右前槽。",
+      "name": "F2L 27",
+      "group": "角棱相连",
+      "solutions": [
+        "R' U2 R2 U R2 U R"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上右。观察两块如何进入右前槽。",
+      "name": "F2L 28",
+      "group": "角棱相连",
+      "solutions": [
+        "U' R U2 R' U F' U' F"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上右。观察两块如何进入右前槽。",
+      "name": "F2L 29",
+      "group": "角棱相连",
+      "solutions": [
+        "U' R U' R' U R U R'"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上前。观察两块如何进入右前槽。",
+      "name": "F2L 30",
+      "group": "角棱相连",
+      "solutions": [
+        "y U L' U L U' L' U' L"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上前。观察两块如何进入右前槽。",
+      "name": "F2L 31",
+      "group": "角棱相连",
+      "solutions": [
+        "R U R' U2 R U' R' U R U' R'"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上右。观察两块如何进入右前槽。",
+      "name": "F2L 32",
+      "group": "角棱相连",
+      "solutions": [
+        "R U' R' U2 F' U' F"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上右。观察两块如何进入右前槽。",
+      "name": "F2L 33",
+      "group": "角棱相连",
+      "solutions": [
+        "R U2 R' U' R U R'"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上前。观察两块如何进入右前槽。",
+      "name": "F2L 34",
+      "group": "角棱相连",
+      "solutions": [
+        "y L' U2 L U L' U' L"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上前。观察两块如何进入右前槽。",
+      "name": "F2L 35",
+      "group": "角棱相连",
+      "solutions": [
+        "U R U' R' U' R U' R' U R U' R'"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在上前右，红蓝棱块在上右。观察两块如何进入右前槽。",
+      "name": "F2L 36",
+      "group": "角棱相连",
+      "solutions": [
+        "F U R U' R' F' R U' R'"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在下前右，红蓝棱块在前右。观察两块如何进入右前槽。",
+      "name": "F2L 37",
+      "group": "角棱均在槽内",
+      "solutions": [
+        "R U' R' U y' R' U2 R U2 R' U R"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在下前右，红蓝棱块在前右。观察两块如何进入右前槽。",
+      "name": "F2L 38",
+      "group": "角棱均在槽内",
+      "solutions": [
+        "R U' R' U' R U R' U2 R U' R'"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在下前右，红蓝棱块在前右。观察两块如何进入右前槽。",
+      "name": "F2L 39",
+      "group": "角棱均在槽内",
+      "solutions": [
+        "R U' R' U' R U' R' U F' U' F"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在下前右，红蓝棱块在前右。观察两块如何进入右前槽。",
+      "name": "F2L 40",
+      "group": "角棱均在槽内",
+      "solutions": [
+        "R U' R' U R U2 R' U R U' R'"
+      ]
+    },
+    {
+      "clue": "红蓝白角块在下前右，红蓝棱块在前右。观察两块如何进入右前槽。",
+      "name": "F2L 41",
+      "group": "角棱均在槽内",
+      "solutions": [
+        "R U' R' y U2 L' U' L U' L' U L"
+      ]
+    }
+  ],
+  "oll": [
+    {
+      "name": "OLL 27",
+      "group": "顶面十字",
+      "solutions": [
+        "R U R' U R U2 R'"
+      ]
+    },
+    {
+      "name": "OLL 26",
+      "group": "顶面十字",
+      "solutions": [
+        "R U2 R' U' R U' R'"
+      ]
+    },
+    {
+      "name": "OLL 21",
+      "group": "顶面十字",
+      "solutions": [
+        "R U R' U R U' R' U R U2 R'",
+        "U R U2 R' U' R U R' U' R U' R'"
+      ]
+    },
+    {
+      "name": "OLL 22",
+      "group": "顶面十字",
+      "solutions": [
+        "R U2 R2 U' R2 U' R2 U2 R"
+      ]
+    },
+    {
+      "name": "OLL 24",
+      "group": "顶面十字",
+      "solutions": [
+        "R U R D R' U' R D' R2",
+        "U' r U R' U' r' F R F'"
+      ]
+    },
+    {
+      "name": "OLL 25",
+      "group": "顶面十字",
+      "solutions": [
+        "R2 D' R U' R' D R U R",
+        "U' F' r U R' U' r' F R"
+      ]
+    },
+    {
+      "name": "OLL 23",
+      "group": "顶面十字",
+      "solutions": [
+        "R2 D R' U2 R D' R' U2 R'",
+        "U2 R2 D' R U2 R' D R U2 R"
+      ]
+    },
+    {
+      "name": "OLL 45",
+      "group": "小色块",
+      "solutions": [
+        "F R U R' U' F'"
+      ]
+    },
+    {
+      "name": "OLL 33",
+      "group": "小色块",
+      "solutions": [
+        "R U R' U' R' F R F'"
+      ]
+    },
+    {
+      "name": "OLL 44",
+      "group": "小色块",
+      "solutions": [
+        "F U R U' R' F'"
+      ]
+    },
+    {
+      "name": "OLL 43",
+      "group": "小色块",
+      "solutions": [
+        "R' U' F' U F R",
+        "U F' U' L' U L F"
+      ]
+    },
+    {
+      "name": "OLL 31",
+      "group": "小色块",
+      "solutions": [
+        "R' U' F U R U' R' F' R"
+      ]
+    },
+    {
+      "name": "OLL 32",
+      "group": "小色块",
+      "solutions": [
+        "S R U R' U' R' F R f'",
+        "U2 L U F' U' L' U L F L'"
+      ]
+    },
+    {
+      "name": "OLL 46",
+      "group": "小色块",
+      "solutions": [
+        "R' U' R' F R F' U R"
+      ]
+    },
+    {
+      "name": "OLL 34",
+      "group": "小色块",
+      "solutions": [
+        "f R f' U' r' U' R U M'",
+        "U R U R2 U' R' F R U R U' F'"
+      ]
+    },
+    {
+      "name": "OLL 38",
+      "group": "小色块",
+      "solutions": [
+        "R U R' U R U' R' U' R' F R F'"
+      ]
+    },
+    {
+      "name": "OLL 36",
+      "group": "小色块",
+      "solutions": [
+        "L' U' L U' L' U L U r U' r' F",
+        "L' U' L U' L' U L U L F' L' F"
+      ]
+    },
+    {
+      "name": "OLL 6",
+      "group": "色块与棱块",
+      "solutions": [
+        "r U2 R' U' R U' r'"
+      ]
+    },
+    {
+      "name": "OLL 5",
+      "group": "色块与棱块",
+      "solutions": [
+        "r' U2 R U R' U r",
+        "U2 l' U2 L U L' U l"
+      ]
+    },
+    {
+      "name": "OLL 28",
+      "group": "色块与棱块",
+      "solutions": [
+        "r U R' U' M U R U' R'",
+        "r U R' U' r' R U R U' R'"
+      ]
+    },
+    {
+      "name": "OLL 57",
+      "group": "色块与棱块",
+      "solutions": [
+        "R U R' U' M' U R U' r'"
+      ]
+    },
+    {
+      "name": "OLL 7",
+      "group": "闪电与钩形",
+      "solutions": [
+        "r U R' U R U2 r'"
+      ]
+    },
+    {
+      "name": "OLL 8",
+      "group": "闪电与钩形",
+      "solutions": [
+        "R' F' r U' r' F2 R",
+        "l' U' L U' L' U2 l"
+      ]
+    },
+    {
+      "name": "OLL 11",
+      "group": "闪电与钩形",
+      "solutions": [
+        "r' R2 U R' U R U2 R' U M'",
+        "U2 r U R' U R' F R F' R U2 r'"
+      ]
+    },
+    {
+      "name": "OLL 12",
+      "group": "闪电与钩形",
+      "solutions": [
+        "r R2 U' R U' R' U2 R U' M",
+        "M' R' U' R U' R' U2 R U' R r'"
+      ]
+    },
+    {
+      "name": "OLL 40",
+      "group": "闪电与钩形",
+      "solutions": [
+        "f R' F' R U R U' R' S'",
+        "U2 R' F R U R' U' F' U R"
+      ]
+    },
+    {
+      "name": "OLL 39",
+      "group": "闪电与钩形",
+      "solutions": [
+        "f' r U r' U' r' F r S",
+        "U2 L F' L' U' L U F U' L'"
+      ]
+    },
+    {
+      "name": "OLL 48",
+      "group": "闪电与钩形",
+      "solutions": [
+        "F R U R' U' R U R' U' F'"
+      ]
+    },
+    {
+      "name": "OLL 47",
+      "group": "闪电与钩形",
+      "solutions": [
+        "F R' F' R U2 R U' R' U R U2 R'",
+        "U R' U' R' F R F' R' F R F' U R"
+      ]
+    },
+    {
+      "name": "OLL 53",
+      "group": "闪电与钩形",
+      "solutions": [
+        "r' U' R U' R' U R U' R' U2 r",
+        "U' l' U2 L U L' U' L U L' U l"
+      ]
+    },
+    {
+      "name": "OLL 54",
+      "group": "闪电与钩形",
+      "solutions": [
+        "r U R' U R U' R' U R U2 r'",
+        "U' r U2 R' U' R U R' U' R U' r'"
+      ]
+    },
+    {
+      "name": "OLL 49",
+      "group": "闪电与钩形",
+      "solutions": [
+        "r U' r2 U r2 U r2 U' r",
+        "r U' r2 U r2 U r2 U' r"
+      ]
+    },
+    {
+      "name": "OLL 50",
+      "group": "闪电与钩形",
+      "solutions": [
+        "r' U r2 U' r2 U' r2 U r'",
+        "r' U r2 U' r2 U' r2 U r'"
+      ]
+    },
+    {
+      "name": "OLL 37",
+      "group": "鱼形与不规则形",
+      "solutions": [
+        "F R' F' R U R U' R'"
+      ]
+    },
+    {
+      "name": "OLL 35",
+      "group": "鱼形与不规则形",
+      "solutions": [
+        "R U2 R2 F R F' R U2 R'",
+        "R U2 R' R' F R F' R U2 R'"
+      ]
+    },
+    {
+      "name": "OLL 9",
+      "group": "鱼形与不规则形",
+      "solutions": [
+        "R U R' U' R' F R2 U R' U' F'"
+      ]
+    },
+    {
+      "name": "OLL 10",
+      "group": "鱼形与不规则形",
+      "solutions": [
+        "R U R' U R' F R F' R U2 R'"
+      ]
+    },
+    {
+      "name": "OLL 29",
+      "group": "鱼形与不规则形",
+      "solutions": [
+        "r2 D' r U r' D r2 U' r' U' r",
+        "U R U R' U' R U' R' F' U' F R U R'"
+      ]
+    },
+    {
+      "name": "OLL 30",
+      "group": "鱼形与不规则形",
+      "solutions": [
+        "F U R U2 R' U' R U2 R' U' F'"
+      ]
+    },
+    {
+      "name": "OLL 41",
+      "group": "鱼形与不规则形",
+      "solutions": [
+        "R U R' U R U2 R' F R U R' U' F'"
+      ]
+    },
+    {
+      "name": "OLL 42",
+      "group": "鱼形与不规则形",
+      "solutions": [
+        "F R U R' U' F' R U2 R2 U' R2 U' R2 U2 R"
+      ]
+    },
+    {
+      "name": "OLL 51",
+      "group": "直线与 L 形",
+      "solutions": [
+        "F U R U' R' U R U' R' F'"
+      ]
+    },
+    {
+      "name": "OLL 52",
+      "group": "直线与 L 形",
+      "solutions": [
+        "R' F' U' F U' R U R' U R",
+        "U2 R U R' U R U' B U' B' R'"
+      ]
+    },
+    {
+      "name": "OLL 56",
+      "group": "直线与 L 形",
+      "solutions": [
+        "r U r' U R U' R' U R U' R' r U' r'"
+      ]
+    },
+    {
+      "name": "OLL 55",
+      "group": "直线与 L 形",
+      "solutions": [
+        "R' F R U R U' R2 F' R2 U' R' U R U R'"
+      ]
+    },
+    {
+      "name": "OLL 16",
+      "group": "直线与 L 形",
+      "solutions": [
+        "R' F' R L' U' L U R' F R"
+      ]
+    },
+    {
+      "name": "OLL 15",
+      "group": "直线与 L 形",
+      "solutions": [
+        "r U r' R U R' U' r U' r'"
+      ]
+    },
+    {
+      "name": "OLL 13",
+      "group": "直线与 L 形",
+      "solutions": [
+        "F U R U' R2 F' R U R U' R'"
+      ]
+    },
+    {
+      "name": "OLL 14",
+      "group": "直线与 L 形",
+      "solutions": [
+        "R' F R U R' F' R F U' F'"
+      ]
+    },
+    {
+      "name": "OLL 1",
+      "group": "点形",
+      "solutions": [
+        "R U2 R2 F R F' U2 R' F R F'",
+        "R U2 R' R' F R F' U2 R' F R F'"
+      ]
+    },
+    {
+      "name": "OLL 2",
+      "group": "点形",
+      "solutions": [
+        "f U R U' R' S' U R U' R' F'",
+        "U' r U r' U2 r U2 R' U2 R U' r'"
+      ]
+    },
+    {
+      "name": "OLL 17",
+      "group": "点形",
+      "solutions": [
+        "F R' F' R U S' R U' R' S",
+        "F R' F' R2 r' U R U' R' U' M'"
+      ]
+    },
+    {
+      "name": "OLL 20",
+      "group": "点形",
+      "solutions": [
+        "S R' U' R U R U R U' R' S'",
+        "r U R' U' M2 U R U' R' U' M'"
+      ]
+    },
+    {
+      "name": "OLL 19",
+      "group": "点形",
+      "solutions": [
+        "S' R U R' S U' R' F R F'",
+        "U' r' R U R U R' U' M' R' F R F'"
+      ]
+    },
+    {
+      "name": "OLL 18",
+      "group": "点形",
+      "solutions": [
+        "r U R' U R U2 r' r' U' R U' R' U2 r"
+      ]
+    },
+    {
+      "name": "OLL 4",
+      "group": "点形",
+      "solutions": [
+        "R' F2 R2 U2 R' F' R U2 R2 F2 R",
+        "U M U' r U2 r' U' R U' R' M'"
+      ]
+    },
+    {
+      "name": "OLL 3",
+      "group": "点形",
+      "solutions": [
+        "R' F2 R2 U2 R' F R U2 R2 F2 R",
+        "U' r' R2 U R' U r U2 r' U M'"
+      ]
+    }
+  ],
+  "pll": [
+    {
+      "name": "PLL Ua",
+      "group": "仅交换棱块",
+      "solutions": [
+        "R U R' U R' U' R2 U' R' U R' U R",
+        "U2 M2 U M U2 M' U M2"
+      ]
+    },
+    {
+      "name": "PLL Ub",
+      "group": "仅交换棱块",
+      "solutions": [
+        "R' U R' U' R' U' R' U R U R2",
+        "U2 M2 U' M U2 M' U' M2 U2"
+      ]
+    },
+    {
+      "name": "PLL H",
+      "group": "仅交换棱块",
+      "solutions": [
+        "M2 U' M2 U2 M2 U' M2"
+      ]
+    },
+    {
+      "name": "PLL Z",
+      "group": "仅交换棱块",
+      "solutions": [
+        "M' U' M2 U' M2 U' M' U2 M2",
+        "U M' U M2 U M2 U M' U2 M2 U"
+      ]
+    },
+    {
+      "name": "PLL Aa",
+      "group": "仅交换角块",
+      "solutions": [
+        "x R' U R' D2 R U' R' D2 R2 x'"
+      ]
+    },
+    {
+      "name": "PLL Ab",
+      "group": "仅交换角块",
+      "solutions": [
+        "x R2 D2 R U R' D2 R U' R x'"
+      ]
+    },
+    {
+      "name": "PLL E",
+      "group": "仅交换角块",
+      "solutions": [
+        "x' R U' R' D R U R' D' R U R' D R U' R' D' x",
+        "x' L' U L D' L' U' L D L' U' L D' L' U L D"
+      ]
+    },
+    {
+      "name": "PLL T",
+      "group": "邻角交换",
+      "solutions": [
+        "R U R' U' R' F R2 U' R' U' R U R' F'"
+      ]
+    },
+    {
+      "name": "PLL F",
+      "group": "邻角交换",
+      "solutions": [
+        "R' U' F' R U R' U' R' F R2 U' R' U' R U R' U R"
+      ]
+    },
+    {
+      "name": "PLL Jb",
+      "group": "邻角交换",
+      "solutions": [
+        "R U R' F' R U R' U' R' F R2 U' R'"
+      ]
+    },
+    {
+      "name": "PLL Ja",
+      "group": "邻角交换",
+      "solutions": [
+        "x R2 F R F' R U2 r' U r U2 x'",
+        "x R2 F R F' R U2 r' U r U2"
+      ]
+    },
+    {
+      "name": "PLL Ra",
+      "group": "邻角交换",
+      "solutions": [
+        "R U' R' U' R U R D R' U' R D' R' U2 R'"
+      ]
+    },
+    {
+      "name": "PLL Rb",
+      "group": "邻角交换",
+      "solutions": [
+        "R' U2 R U2 R' F R U R' U' R' F' R2",
+        "U R2 F R U R U' R' F' R U2 R' U2 R U"
+      ]
+    },
+    {
+      "name": "PLL Y",
+      "group": "对角交换",
+      "solutions": [
+        "F R U' R' U' R U R' F' R U R' U' R' F R F'"
+      ]
+    },
+    {
+      "name": "PLL Na",
+      "group": "对角交换",
+      "solutions": [
+        "R U R' U R U R' F' R U R' U' R' F R2 U' R' U2 R U' R'"
+      ]
+    },
+    {
+      "name": "PLL Nb",
+      "group": "对角交换",
+      "solutions": [
+        "R' U R U' R' F' U' F R U R' U' R U' f R f'",
+        "R' U R U' R' F' U' F R U R' F R' F' R U' R"
+      ]
+    },
+    {
+      "name": "PLL V",
+      "group": "对角交换",
+      "solutions": [
+        "R' U R' U' R D' R' D R' U D' R2 U' R2 D R2"
+      ]
+    },
+    {
+      "name": "PLL Ga",
+      "group": "G 类交换",
+      "solutions": [
+        "R2 U R' U R' U' R U' R2 D U' R' U R D'",
+        "R2 U R' U R' U' R U' R2 U' D R' U R D'"
+      ]
+    },
+    {
+      "name": "PLL Gb",
+      "group": "G 类交换",
+      "solutions": [
+        "D R' U' R U D' R2 U R' U R U' R U' R2",
+        "R' U' R U D' R2 U R' U R U' R U' R2 D"
+      ]
+    },
+    {
+      "name": "PLL Gc",
+      "group": "G 类交换",
+      "solutions": [
+        "D R2 U' R U' R U R' U R2 D' U R U' R'",
+        "R2 U' R U' R U R' U R2 U D' R U' R' D"
+      ]
+    },
+    {
+      "name": "PLL Gd",
+      "group": "G 类交换",
+      "solutions": [
+        "R U R' U' D R2 U' R U' R' U R' U R2 D'"
+      ]
+    }
+  ]
+}
