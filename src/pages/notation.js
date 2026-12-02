@@ -1,3 +1,5 @@
+import { CubeViewer } from '../core/viewer.js';
+
 export function renderNotation() {
   const page = document.createElement('div');
 
@@ -5,16 +7,32 @@ export function renderNotation() {
   head.className = 'page-head';
   head.innerHTML = `
     <h1>记号</h1>
-    <p>拖拽旋转魔方，点按钮看 R L U D F B 分别对应哪一层的什么方向，以及 x y z 三个整体转动。</p>
+    <p>先看清楚这个魔方：拖拽旋转，从任意角度观察它。</p>
   `;
 
-  const box = document.createElement('div');
-  box.className = 'placeholder';
-  box.innerHTML = `
-    <h2>3D 魔方待接入</h2>
-    <p>M1 只搭了骨架。下一步（M2）用 three.js 渲染可拖拽的魔方。</p>
-  `;
+  const stage = document.createElement('div');
+  stage.className = 'stage';
 
-  page.append(head, box);
+  const hint = document.createElement('div');
+  hint.className = 'stage-hint';
+  hint.textContent = '拖动旋转 · 滚轮缩放';
+
+  const reset = document.createElement('button');
+  reset.className = 'stage-btn';
+  reset.type = 'button';
+  reset.textContent = '重置视角';
+
+  stage.append(hint, reset);
+
+  const caption = document.createElement('p');
+  caption.className = 'stage-caption';
+  caption.textContent = 'R / L / U / D / F / B 六个操作的演示，下一步接在这里。';
+
+  page.append(head, stage, caption);
+
+  const viewer = new CubeViewer(stage);
+  reset.addEventListener('click', () => viewer.resetView());
+
+  page.__cleanup = () => viewer.dispose();
   return page;
 }

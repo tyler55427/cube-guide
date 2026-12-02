@@ -41,6 +41,8 @@ function markNav(activeNav, hash) {
   subnav.hidden = activeNav !== 'algs';
 }
 
+let cleanup = null;
+
 function render() {
   const hash = currentRoute();
   const route = ROUTES[hash];
@@ -51,8 +53,16 @@ function render() {
   }
 
   markNav(route.nav, hash);
+
+  if (typeof cleanup === 'function') cleanup();
+  cleanup = null;
+
   app.innerHTML = '';
-  app.appendChild(route.render());
+  const page = route.render();
+  app.appendChild(page);
+
+  if (typeof page.__cleanup === 'function') cleanup = page.__cleanup;
+
   if (hint) hint.textContent = hash;
   window.scrollTo(0, 0);
 }

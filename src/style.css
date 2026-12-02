@@ -139,6 +139,50 @@ body {
 .page-head h1 { font-size: 26px; font-weight: 600; letter-spacing: -0.01em; }
 .page-head p { margin-top: 6px; font-size: 14px; color: var(--ink3); }
 
+/* ---------- stage ---------- */
+.stage {
+  position: relative;
+  height: 540px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #f5f3ec;
+  overflow: hidden;
+}
+
+.stage canvas { display: block; }
+
+.stage-hint {
+  position: absolute;
+  left: 16px;
+  bottom: 14px;
+  font-size: 12px;
+  color: var(--ink3);
+  pointer-events: none;
+  user-select: none;
+}
+
+.stage-btn {
+  position: absolute;
+  right: 14px;
+  bottom: 12px;
+  padding: 6px 12px;
+  font-size: 12.5px;
+  font-family: inherit;
+  color: var(--ink2);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+.stage-btn:hover { background: #faf8f2; border-color: #d3cec0; }
+
+.stage-caption {
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--ink3);
+}
+
 /* ---------- placeholder ---------- */
 .placeholder {
   border: 1px dashed #d8d4c8;
@@ -211,6 +255,7 @@ body {
 
   #app { padding: 26px 18px 44px; }
   .foot { padding: 14px 18px 22px; }
+  .stage { height: 400px; }
 }
 
 @media (max-width: 520px) {
