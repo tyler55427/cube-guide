@@ -21,26 +21,17 @@ export function renderAlgs(group) {
   const head = document.createElement('div');
   head.className = 'page-head';
   head.innerHTML = `
-    <h1>公式</h1>
+    <h1>${meta.label}</h1>
     <p>${meta.hint}</p>
   `;
-
-  const tabs = document.createElement('div');
-  tabs.className = 'subtabs';
-  tabs.innerHTML = Object.entries(GROUPS)
-    .map(([key, g]) => {
-      const current = key === group ? ' aria-current="page"' : '';
-      return `<a href="#/${key}"${current}>${g.label}</a>`;
-    })
-    .join('');
 
   const box = document.createElement('div');
   box.className = 'placeholder';
   box.innerHTML = `
     <h2>${meta.label} 情况列表待接入</h2>
-    <p>M1 只搭了骨架。后续会在这里显示每个情况的缩略图和对应的 3D 演示。</p>
+    <p>情况列表会挂在左侧「公式」下面。这里将显示选中情况的 3D 演示和对应解法。</p>
   `;
 
-  page.append(head, tabs, box);
+  page.append(head, box);
   return page;
 }

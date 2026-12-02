@@ -12,6 +12,7 @@ const ROUTES = {
 const DEFAULT_ROUTE = '#/notation';
 const app = document.getElementById('app');
 const nav = document.getElementById('nav');
+const subnav = document.getElementById('subnav');
 const hint = document.getElementById('route-hint');
 
 function currentRoute() {
@@ -19,14 +20,25 @@ function currentRoute() {
   return ROUTES[hash] ? hash : DEFAULT_ROUTE;
 }
 
-function markNav(activeNav) {
-  nav.querySelectorAll('a').forEach((a) => {
+function markNav(activeNav, hash) {
+  nav.querySelectorAll('a[data-nav]').forEach((a) => {
     if (a.dataset.nav === activeNav) {
       a.setAttribute('aria-current', 'page');
     } else {
       a.removeAttribute('aria-current');
     }
   });
+
+  subnav.querySelectorAll('a').forEach((a) => {
+    const target = '#/' + a.dataset.group;
+    if (target === hash) {
+      a.setAttribute('aria-current', 'page');
+    } else {
+      a.removeAttribute('aria-current');
+    }
+  });
+
+  subnav.hidden = activeNav !== 'algs';
 }
 
 function render() {
@@ -38,7 +50,7 @@ function render() {
     return;
   }
 
-  markNav(route.nav);
+  markNav(route.nav, hash);
   app.innerHTML = '';
   app.appendChild(route.render());
   if (hint) hint.textContent = hash;

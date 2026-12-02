@@ -6,25 +6,39 @@
   <title>魔方图解</title>
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#/notation">
-      <span class="brand-mark" aria-hidden="true">
-        <i></i><i></i><i></i><i></i>
-      </span>
-      <span>魔方图解</span>
-    </a>
-    <nav class="nav" id="nav">
-      <a href="#/notation" data-nav="notation">记号</a>
-      <a href="#/f2l" data-nav="algs">公式</a>
-    </nav>
-  </header>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#/notation">
+        <span class="brand-mark" aria-hidden="true">
+          <i></i><i></i><i></i><i></i>
+        </span>
+        <span>魔方图解</span>
+      </a>
 
-  <main id="app"></main>
+      <nav class="nav" id="nav" aria-label="主导航">
+        <a href="#/notation" data-nav="notation">记号</a>
 
-  <footer class="foot">
-    <span>cube-guide</span>
-    <span id="route-hint"></span>
-  </footer>
+        <a href="#/f2l" data-nav="algs">公式</a>
+        <div class="subnav" id="subnav">
+          <a href="#/f2l" data-group="f2l">F2L</a>
+          <a href="#/oll" data-group="oll">OLL</a>
+          <a href="#/pll" data-group="pll">PLL</a>
+        </div>
+      </nav>
+
+      <div class="side-foot">
+        <span id="route-hint"></span>
+      </div>
+    </aside>
+
+    <div class="main">
+      <main id="app"></main>
+      <footer class="foot">
+        <span>cube-guide</span>
+        <span>魔方图解</span>
+      </footer>
+    </div>
+  </div>
 
   <script type="module" src="/src/main.js"></script>
 </body>
