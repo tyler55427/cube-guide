@@ -102,6 +102,9 @@ select { display:block;width:100%;padding:10px;margin:8px 0;border-radius:7px;bo
 
 .notation-page .stage { min-height:clamp(320px,49vh,520px) }
 .notation-page .shadow { width:min(43%,300px);left:50%;transform:translateX(-50%) }
+.slice-controls { display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:8px 18px;border-top:1px solid var(--line);font-size:14px }
+.slice-controls button { min-width:36px;padding:5px 8px;font-family:Consolas,monospace }
+.slice-description { color:var(--muted) }
 
 .case-gallery { display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:14px }
 .case-gallery a { display:block;overflow:hidden;border:1px solid var(--line);border-radius:12px;background:radial-gradient(ellipse at center,#fff,#edf2f8);transition:border-color .15s }
@@ -109,7 +112,10 @@ select { display:block;width:100%;padding:10px;margin:8px 0;border-radius:7px;bo
 .case-gallery img { display:block;width:100%;height:auto;aspect-ratio:6 / 5 }
 .gallery-return { display:inline-block;color:var(--blue);font-size:14px;margin-bottom:10px }
 @media(max-width:520px) { .case-gallery { grid-template-columns:repeat(2,minmax(0,1fr));gap:10px } }
-.formula-actions,.editor-actions { display:flex;flex-wrap:wrap;gap:8px;margin-top:16px }
+.formula-actions { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:8px;margin-top:16px }
+.editor-actions { display:flex;flex-wrap:wrap;gap:8px;margin-top:16px }
+.catalogue-toolbar { display:grid;justify-items:end;margin-bottom:14px }
+.export-catalogue { padding:8px 12px;font-size:14px }
 .formula-actions button,.editor-actions button { padding:7px 12px;font-size:14px }
 .delete-solution,.form-error { color:#a52b28 }
 .form-error:not(:empty) { margin-top:8px;font-size:14px }
@@ -121,3 +127,4 @@ select { display:block;width:100%;padding:10px;margin:8px 0;border-radius:7px;bo
 .editor-actions { justify-content:flex-end }
 .editor-actions .primary { width:auto;margin:0 }
 .variants { flex-wrap:wrap;justify-content:flex-end }
+.variants button { min-width:0;overflow-wrap:anywhere }

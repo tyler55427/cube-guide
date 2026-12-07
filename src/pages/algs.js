@@ -1,5 +1,6 @@
 import cases from '../core/cases.json';
-import { solutionKey, readSolutions, deleteSolution, publishedSolutions, exportCatalogue } from '../core/custom-formulas.js';
+import { caseTitle } from '../core/case-order.js';
+import { solutionKey, readSolutions, deleteSolution, publishedSolutions } from '../core/custom-formulas.js';
 import { openFormulaEditor } from './formula-editor.js';
 import { stageMarkup, mountViewer, icon } from '../core/stage.js';
 import { inverse, caseSetup } from '../core/moves.js';
@@ -11,6 +12,7 @@ const stages = {
 };
 export function renderAlgs(group, caseIndex) {
   const row = cases[group][caseIndex];
+  const title = caseTitle(group, caseIndex, row);
   const key = solutionKey(group, caseIndex);
   const base = publishedSolutions(group, row);
 
@@ -21,11 +23,18 @@ export function renderAlgs(group, caseIndex) {
     <p class="guide">${row.clue || stages[group][1]}</p><div class="solution-head"><h3>对应解法</h3><div class="variants"></div></div>
     <div class="tokens" aria-label="公式步骤"></div><p class="progress" aria-live="polite"></p>
     <div class="steps"><button class="prev">上一步</button><button class="next">下一步</button><button class="restart">回到起点</button></div><button class="primary play"></button>
-    ${import.meta.env.DEV ? `<div class="formula-actions"><button class="add-solution">添加解法</button><button class="delete-solution" hidden>删除此解法</button><button class="export-catalogue">导出待发布公式库</button></div><p class="guide">修改保存在本机草稿中。导出后，将文件替换到 src/core 并提交到 main 发布。</p><p class="form-error" role="alert"></p>` : ''}
+    ${import.meta.env.DEV ? `
+      <div class="formula-actions">
+        <button class="add-solution">添加解法</button>
+        <button class="edit-solution">修改解法</button>
+        <button class="rename-solution">重命名</button>
+        <button class="delete-solution">删除解法</button>
+      </div>
+      <p class="form-error" role="alert"></p>` : ''}
     </div></section></div>`;
   const viewer = mountViewer(page, { muteLastLayer: group === 'f2l' });
   const el=selector=>page.querySelector(selector);
-  el('h1').textContent = row.name + ' · ' + row.group;
+  el('h1').textContent = title + ' · ' + row.group;
   const setup = caseSetup(row);
   let solutions, editor;
   let tokens, index=0, selected=0, generation=0, busy=false, playing=false;
@@ -50,11 +59,18 @@ export function renderAlgs(group, caseIndex) {
   function choose(solution){
     selected=solution;
     tokens=solutions[selected]?.formula.split(' ') ?? [];
-    el('.variants').innerHTML = solutions.map((item, i) => {
-      return `<button aria-pressed="${i === selected}" data-index="${i}">${item.label}</button>`;
-    }).join('');
-    if (import.meta.env.DEV) el('.delete-solution').hidden = !solutions[selected];
-    el('.variants').querySelectorAll('button').forEach(b=>b.onclick=()=>choose(Number(b.dataset.index)));
+    el('.variants').replaceChildren(...solutions.map((item, i) => {
+      const button = document.createElement('button');
+      button.textContent = item.label;
+      button.setAttribute('aria-pressed', String(i === selected));
+      button.onclick = () => choose(i);
+      return button;
+    }));
+    if (import.meta.env.DEV) {
+      for (const action of ['edit', 'rename', 'delete']) {
+        el('.' + action + '-solution').disabled = !solutions[selected];
+      }
+    }
     reset();
   }
   async function step(direction){
@@ -80,18 +96,21 @@ export function renderAlgs(group, caseIndex) {
     choose(Math.max(0, solutions.findIndex(s => s.id === selectedId)));
   }
   if (import.meta.env.DEV) {
-    el('.export-catalogue').onclick = () => {
-      try { exportCatalogue(); } catch {
-        el('.form-error').textContent = '导出失败，请检查浏览器的本地存储和下载权限。';
-      }
-    };
     el('.add-solution').onclick = () => {
       reset();
-      editor = openFormulaEditor(key, row.name, base, refresh);
+      editor = openFormulaEditor(key, title, base, refresh);
+    };
+    el('.edit-solution').onclick = () => {
+      const item = solutions[selected];
+      if (item) editor = openFormulaEditor(key, title, base, refresh, { item });
+    };
+    el('.rename-solution').onclick = () => {
+      const item = solutions[selected];
+      if (item) editor = openFormulaEditor(key, title, base, refresh, { item, rename: true });
     };
     el('.delete-solution').onclick = () => {
       const item = solutions[selected];
-      if (!item || !window.confirm(`删除「${row.name}」的${item.label}？`)) return;
+      if (!item || !window.confirm(`删除「${title}」的${item.label}？`)) return;
       try {
         deleteSolution(item);
       } catch {

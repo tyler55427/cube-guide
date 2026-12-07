@@ -27,7 +27,9 @@ export function exportCatalogue() {
   for (const [group, rows] of Object.entries(cases)) {
     for (const [index, row] of rows.entries()) {
       const base = publishedSolutions(group, row);
-      const formulas = readSolutions(solutionKey(group, index), base, true).map(item => item.formula);
+      const formulas = readSolutions(solutionKey(group, index), base, true).map(({formula, name}) =>
+        name ? { formula, name } : formula
+      );
       if (JSON.stringify(formulas) === JSON.stringify(row.solutions)) continue;
       catalogue.cases[group] ??= {};
       catalogue.cases[group][row.name] = formulas;
@@ -43,23 +45,31 @@ export function exportCatalogue() {
 }
 
 export function readSolutions(key, builtins, requireStorage = false) {
-  const defaults = builtins.map((formula, i) => ({
-    id: key + 'default:' + formula, formula, builtin: true, label: '解法 ' + (i + 1)
-  }));
+  const defaults = builtins.map((entry, i) => {
+    const {formula, name} = typeof entry === 'string' ? { formula: entry } : entry;
+    return { id: key + 'default:' + formula, formula, name, builtin: true, label: name || '解法 ' + (i + 1) };
+  });
   if (!import.meta.env.DEV) return defaults;
   const removed = new Set();
+  const overrides = new Map();
   const items = [];
   try {
     for (let i = 0; i < localStorage.length; i++) {
       const id = localStorage.key(i);
       if (!id?.startsWith(key)) continue;
-      if (id.startsWith(key + 'default:')) {
-        removed.add(id);
-        continue;
-      }
       try {
-        const formula = normalizeFormula(localStorage.getItem(id));
-        items.push({ id, formula });
+        const saved = localStorage.getItem(id);
+        if (id.startsWith(key + 'default:')) {
+          if (saved === 'removed') removed.add(id);
+          else if (saved) {
+            const {formula, name} = JSON.parse(saved);
+            overrides.set(id, { formula: formula && normalizeFormula(formula), name });
+          }
+          continue;
+        }
+        if (!saved) continue;
+        const {formula, name} = saved.startsWith('{') ? JSON.parse(saved) : { formula: saved };
+        items.push({ id, formula: normalizeFormula(formula), name });
       } catch { /* Skip an unreadable saved formula. */ }
     }
   } catch (error) {
@@ -67,9 +77,26 @@ export function readSolutions(key, builtins, requireStorage = false) {
   }
   items.sort((a, b) => a.id.localeCompare(b.id));
   return [
-    ...defaults.filter(item => !removed.has(item.id)),
-    ...items.map((item, i) => ({ ...item, label: '自定义 ' + (i + 1) }))
+    ...defaults.filter(item => !removed.has(item.id)).map(item => {
+      const draft = overrides.get(item.id);
+      return {
+        ...item,
+        formula: draft?.formula ?? item.formula,
+        name: draft?.name ?? item.name,
+        label: draft?.name ?? item.label
+      };
+    }),
+    ...items.map((item, i) => ({ ...item, label: item.name || '自定义 ' + (i + 1) }))
   ];
+}
+
+export function renameSolution(key, builtins, id, input) {
+  const name = input.trim();
+  if (!name || name.length > 48) throw new Error('请输入 1–48 个字符的解法名称。');
+  const item = readSolutions(key, builtins, true).find(solution => solution.id === id);
+  if (!item) throw new Error('这条解法已删除。');
+  localStorage.setItem(id, JSON.stringify({ formula: item.formula, name }));
+  return id;
 }
 
 export function deleteSolution(item) {
@@ -77,10 +104,17 @@ export function deleteSolution(item) {
   else localStorage.removeItem(item.id);
 }
 
-export function saveSolution(key, input, builtins) {
+export function saveSolution(key, input, builtins, existingId) {
   const formula = normalizeFormula(input);
-  if (readSolutions(key, builtins).some(item => item.formula === formula)) {
+  const solutions = readSolutions(key, builtins, true);
+  if (solutions.some(item => item.id !== existingId && item.formula === formula)) {
     throw new Error('这个局面已经有相同的解法。');
+  }
+  if (existingId) {
+    const item = solutions.find(solution => solution.id === existingId);
+    if (!item) throw new Error('这条解法已删除。');
+    localStorage.setItem(existingId, JSON.stringify({ formula, name: item.name }));
+    return existingId;
   }
   const random = crypto.getRandomValues(new Uint32Array(2)).join('-');
   const id = key + Date.now() + '-' + random;

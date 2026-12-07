@@ -635,6 +635,7 @@
     },
     {
       "name": "OLL 42",
+      "displayName": "OLL 55",
       "group": "鱼形与不规则形",
       "solutions": [
         "F R U R' U' F' R U2 R2 U' R2 U' R2 U2 R"
@@ -671,6 +672,7 @@
     },
     {
       "name": "OLL 16",
+      "displayName": "OLL 15",
       "group": "直线与 L 形",
       "solutions": [
         "R' F' R L' U' L U R' F R"
@@ -678,6 +680,7 @@
     },
     {
       "name": "OLL 15",
+      "displayName": "OLL 16",
       "group": "直线与 L 形",
       "solutions": [
         "r U r' R U R' U' r U' r'"
@@ -758,6 +761,17 @@
       "solutions": [
         "R' F2 R2 U2 R' F R U2 R2 F2 R",
         "U' r' R2 U R' U r U2 r' U M'"
+      ]
+    },
+    {
+      "name": "OLL 42 (SpeedCubeDB)",
+      "displayName": "OLL 42",
+      "group": "鱼形与不规则形",
+      "solutions": [
+        "R' U' R U' R' U2 R F R U R' U' F'",
+        "y F S' R U R' U' F' U S",
+        "y R' F R F' R' F R F' R U R' U' R U R'",
+        "y R' U' F2 u' R U R' D R2 B"
       ]
     }
   ],

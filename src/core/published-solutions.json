@@ -1,4 +1,450 @@
 {
-  "revision": "initial",
-  "cases": {}
+  "revision": "f87ead3d-ca52-4098-b489-28390d60a40b",
+  "cases": {
+    "f2l": {
+      "F2L 01": [
+        {
+          "formula": "U R U' R'",
+          "name": "右手"
+        }
+      ],
+      "F2L 02": [
+        {
+          "formula": "d' L' U L",
+          "name": "左手"
+        }
+      ],
+      "F2L 03": [
+        {
+          "formula": "R U R'",
+          "name": "右手"
+        }
+      ],
+      "F2L 04": [
+        {
+          "formula": "y L' U' L",
+          "name": "左手"
+        }
+      ],
+      "F2L 05": [
+        {
+          "formula": "U' R U R' U2 R U' R'",
+          "name": "右手"
+        }
+      ],
+      "F2L 06": [
+        {
+          "formula": "y U L' U' L U2 L' U L",
+          "name": "左手"
+        },
+        {
+          "formula": "U' r U' R' U R U r'",
+          "name": "右手"
+        }
+      ],
+      "F2L 07": [
+        {
+          "formula": "U' R U2 R' U2 R U' R'",
+          "name": "右手"
+        }
+      ],
+      "F2L 08": [
+        {
+          "formula": "y U L' U2 L U2 L' U L",
+          "name": "左手"
+        }
+      ],
+      "F2L 09": [
+        {
+          "formula": "U' R U R' U R U R'",
+          "name": "右手"
+        }
+      ],
+      "F2L 10": [
+        {
+          "formula": "U' R U' R' d R' U' R",
+          "name": "右手"
+        }
+      ],
+      "F2L 11": [
+        {
+          "formula": "U R U2 R' U R U' R'",
+          "name": "右手"
+        }
+      ],
+      "F2L 12": [
+        {
+          "formula": "d' L' U2 L U' L' U L",
+          "name": "左手"
+        }
+      ],
+      "F2L 13": [
+        {
+          "formula": "U2 R U R' U R U' R'",
+          "name": "右手"
+        }
+      ],
+      "F2L 14": [
+        {
+          "formula": "y U2 L' U' L U' L' U L",
+          "name": "左手"
+        }
+      ],
+      "F2L 15": [
+        {
+          "formula": "R' F' R U R U' R' F",
+          "name": "右手"
+        }
+      ],
+      "F2L 16": [
+        {
+          "formula": "U R U' R' d' L' U L",
+          "name": "左手"
+        }
+      ],
+      "F2L 17": [
+        {
+          "formula": "R U' R' U R U' R'",
+          "name": "右手"
+        }
+      ],
+      "F2L 18": [
+        {
+          "formula": "y L' U L U' L' U L",
+          "name": "左手"
+        }
+      ],
+      "F2L 19": [
+        {
+          "formula": "R U R' U' R U R'",
+          "name": "右手"
+        }
+      ],
+      "F2L 20": [
+        {
+          "formula": "y L' U' L U L' U' L",
+          "name": "左手"
+        }
+      ],
+      "F2L 21": [
+        {
+          "formula": "U R U' R' U R U' R' U R U' R'",
+          "name": "右手1"
+        },
+        {
+          "formula": "R U R' U' R U R' U' R U R' U'",
+          "name": "右手2"
+        }
+      ],
+      "F2L 22": [
+        {
+          "formula": "R U' R' d R' U R",
+          "name": "右手"
+        }
+      ],
+      "F2L 23": [
+        {
+          "formula": "U' R U' R' U2 R U' R'",
+          "name": "右手"
+        }
+      ],
+      "F2L 24": [
+        {
+          "formula": "U' R U R' d R' U' R",
+          "name": "右手"
+        },
+        {
+          "formula": "U2 R U R' d' L' U L",
+          "name": "左手"
+        }
+      ],
+      "F2L 25": [
+        {
+          "formula": "U' R U2 R' U R U R'",
+          "name": "右手"
+        }
+      ],
+      "F2L 26": [
+        {
+          "formula": "U' R U M' U' R' U R U r'",
+          "name": "右手"
+        }
+      ],
+      "F2L 27": [
+        {
+          "formula": "R U' R' U R U' R' U2 R U' R'",
+          "name": "右手"
+        }
+      ],
+      "F2L 28": [
+        {
+          "formula": "U' R U2 R' d R' U' R",
+          "name": "右手"
+        }
+      ],
+      "F2L 29": [
+        {
+          "formula": "U' R U' R' U R U R'",
+          "name": "右手"
+        }
+      ],
+      "F2L 30": [
+        {
+          "formula": "d R' U R U' R' U' R",
+          "name": "左手"
+        }
+      ],
+      "F2L 31": [
+        {
+          "formula": "R U R' U2 R U' R' U R U' R'",
+          "name": "右手"
+        }
+      ],
+      "F2L 32": [
+        "R U' R' d U R' U' R"
+      ],
+      "F2L 33": [
+        {
+          "formula": "R U2 R' U' R U R'",
+          "name": "右手"
+        }
+      ],
+      "F2L 34": [
+        {
+          "formula": "y L' U2 L U L' U' L",
+          "name": "左手"
+        }
+      ],
+      "F2L 35": [
+        {
+          "formula": "U R U' R' U' R U' R' U R U' R'",
+          "name": "右手"
+        }
+      ],
+      "F2L 36": [
+        {
+          "formula": "d' L' U L U L' U L U' L' U L",
+          "name": "左手"
+        }
+      ],
+      "F2L 37": [
+        "R U' R' d R' U2 R U2 R' U R"
+      ],
+      "F2L 38": [
+        {
+          "formula": "R U' R' U' R U R' U2 R U' R'",
+          "name": "右手"
+        }
+      ],
+      "F2L 39": [
+        {
+          "formula": "R U' R' U' R U' R' d R' U' R",
+          "name": "右手"
+        }
+      ],
+      "F2L 40": [
+        {
+          "formula": "R U' R' U R U2 R' U R U' R'",
+          "name": "右手"
+        }
+      ],
+      "F2L 41": [
+        {
+          "formula": "R U' R' y U2 L' U' L U' L' U L",
+          "name": "左手"
+        }
+      ]
+    },
+    "oll": {
+      "OLL 26": [
+        "U' R' U' R U' R' U2 R"
+      ],
+      "OLL 24": [
+        "U2 l U R' D R U' R' D' x",
+        {
+          "formula": "U' r U R' U' r' F R F'",
+          "name": "解法 2"
+        }
+      ],
+      "OLL 25": [
+        "U' F' r U R' U' r' F R"
+      ],
+      "OLL 23": [
+        "R U R' U R U2 R2 U' R U' R' U2 R"
+      ],
+      "OLL 44": [
+        "F U R U' R' F'",
+        {
+          "formula": "U2 f R U R' U' f'",
+          "name": "解法 2"
+        }
+      ],
+      "OLL 43": [
+        "R' U' F' U F R",
+        "U' f' L' U' L U f"
+      ],
+      "OLL 32": [
+        "S R U R' U' R' F R f'"
+      ],
+      "OLL 34": [
+        "f R f' U' r' U' R U M'"
+      ],
+      "OLL 36": [
+        {
+          "formula": "L' U' L U' L' U L U L F' L' F",
+          "name": "解法 1"
+        }
+      ],
+      "OLL 5": [
+        "r' U2 R U R' U r"
+      ],
+      "OLL 8": [
+        {
+          "formula": "l' U' L U' L' U2 l",
+          "name": "解法 1"
+        }
+      ],
+      "OLL 11": [
+        {
+          "formula": "U2 r U R' U R' F R F' R U2 r'",
+          "name": "解法 1"
+        }
+      ],
+      "OLL 12": [
+        "U F R U R' U' F' U F R U R' U' F'"
+      ],
+      "OLL 40": [
+        {
+          "formula": "U2 R' F R U R' U' F' U R",
+          "name": "解法 1"
+        }
+      ],
+      "OLL 39": [
+        "l U' l' U' l F U l' R U' R'"
+      ],
+      "OLL 47": [
+        "U F' L' U' L U L' U' L U F"
+      ],
+      "OLL 53": [
+        {
+          "formula": "U' l' U2 L U L' U' L U L' U l",
+          "name": "解法 1"
+        }
+      ],
+      "OLL 54": [
+        {
+          "formula": "U' r U2 R' U' R U R' U' R U' r'",
+          "name": "解法 1"
+        }
+      ],
+      "OLL 49": [],
+      "OLL 50": [],
+      "OLL 35": [
+        {
+          "formula": "R U2 R' R' F R F' R U2 R'",
+          "name": "解法 1"
+        }
+      ],
+      "OLL 10": [
+        "U F R U R' U' F' U R' U' R' F R F' U R"
+      ],
+      "OLL 29": [
+        "r2 D' r U r' D r2 U' r' U' r"
+      ],
+      "OLL 30": [
+        "U2 f R U R2 U' R' U R2 U' R' f'"
+      ],
+      "OLL 51": [
+        "F U R U' R' U R U' R' F'",
+        {
+          "formula": "U2 f R U R' U' R U R' U' f'",
+          "name": "解法 2"
+        }
+      ],
+      "OLL 52": [
+        "U F R U R' U' F' U2 R' U' R U' R' U2 R",
+        "U' F R U R' U' F' U2 R U R' U R U2 R'"
+      ],
+      "OLL 55": [
+        "F R U R' U' F' R U2 R2 U' R2 U' R2 U2 R"
+      ],
+      "OLL 16": [
+        "U2 r' U' r R' U' R U r' U r"
+      ],
+      "OLL 1": [
+        "R U2 R2 F R F' U2 R' F R F'"
+      ],
+      "OLL 2": [
+        "U2 F R U R' U' S R U R' U' f'",
+        "f U R U' R' S' U R U' R' F'"
+      ],
+      "OLL 17": [
+        "U2 f R U R' U' f' U' R U R' U' R' F R F'"
+      ],
+      "OLL 4": [
+        "f R U R' U' f' U F R U R' U' F'"
+      ],
+      "OLL 3": [
+        "U2 f R U R' U' f' U' F R U R' U' F'"
+      ],
+      "OLL 42 (SpeedCubeDB)": [
+        "R' U' R U' R' U2 R F R U R' U' F'"
+      ]
+    },
+    "pll": {
+      "PLL Z": [
+        "M' U' M2 U' M2 U' M' U2 M2"
+      ],
+      "PLL Aa": [
+        "l' U R' D2 R U' R' D2 R2 x'",
+        {
+          "formula": "R' D' R U2 R' D R U' R' D' R U' R' D R",
+          "name": "解法 2"
+        }
+      ],
+      "PLL Ab": [
+        "U l U' R D2 R' U R D2 R2 x",
+        {
+          "formula": "R' D' R U R' D R U R' D' R U2 R' D R",
+          "name": "解法 2"
+        }
+      ],
+      "PLL E": [
+        "x' R U' R' D R U R' D' R U R' D R U' R' D' x"
+      ],
+      "PLL Ja": [
+        {
+          "formula": "M' R' F R F' R U2 r' U r U2 r'",
+          "name": "解法 1"
+        }
+      ],
+      "PLL Rb": [
+        {
+          "formula": "U R2 F R U R U' R' F' R U2 R' U2 R U",
+          "name": "解法 1"
+        }
+      ],
+      "PLL Nb": [
+        {
+          "formula": "R' U R U' R' F' U' F R U R' F R' F' R U' R",
+          "name": "解法 1"
+        }
+      ],
+      "PLL Ga": [
+        "R2 U R' U R' U' R U' R2 D U' R' U R D'"
+      ],
+      "PLL Gb": [
+        {
+          "formula": "R' U' R U D' R2 U R' U R U' R U' R2 D",
+          "name": "解法 1"
+        }
+      ],
+      "PLL Gc": [
+        {
+          "formula": "R2 U' R U' R U R' U R2 U D' R U' R' D",
+          "name": "解法 1"
+        }
+      ]
+    }
+  }
 }

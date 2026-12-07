@@ -1,4 +1,5 @@
 import cases from '../core/cases.json';
+import { caseTitle, orderedCaseIndices } from '../core/case-order.js';
 import { CubeViewer } from '../core/viewer.js';
 import { caseSetup } from '../core/moves.js';
 
@@ -38,10 +39,12 @@ export function renderGallery(group) {
     }
   }, {rootMargin: '160px'});
 
-  cases[group].forEach((row, index) => {
+  const rows = cases[group];
+  for (const index of orderedCaseIndices(group, rows)) {
+    const row = rows[index];
     const link = document.createElement('a');
     link.href = '#/' + group + '/' + (index + 1);
-    link.title = row.name + ' · ' + row.group;
+    link.title = caseTitle(group, index, row) + ' · ' + row.group;
     link.setAttribute('aria-label', '查看 ' + link.title + ' 的解法');
     const image = document.createElement('img');
     image.alt = '';
@@ -52,7 +55,7 @@ export function renderGallery(group) {
     else observer.observe(image);
     link.append(image);
     gallery.append(link);
-  });
+  }
 
   gallery.__cleanup = () => {
     cancelAnimationFrame(frame);
